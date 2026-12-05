@@ -14,8 +14,8 @@ source_aarch64=(
   "$_pkgname-$pkgver-aarch64::$url/releases/download/v$pkgver/${_pkgname}_linux_arm64"
 )
 arch=('x86_64' 'aarch64')
-sha512sums_x86_64=('728a7b1031b7ce93d7811bc0da451ad6a638c0e80d8cf5ece534eab490daf4afff33640d5a50cec549e7a751ba915937d6b5c94ce5bf5c942485482b9e4c900e')
-sha512sums_aarch64=('67d661c399e0e81cee99ea158711878fed5fd1b20bf194e8885e6c48637599be3a7b61a8a045db2c20150d3478d71a5e62d7f317635bb6870e563910555f6d03')
+sha512sums_x86_64=('ab94e88f0432233949b5089292744ebb31b78f978548eaeeb8984a46af8f5da2cafea95a3d2cbf60ff9488c4d8e7a5ca37a39f00c16e4dc6b20b4251f0e642e3')
+sha512sums_aarch64=('9ae4c97d3c6f01c7441f29a2ad2336c06c17429249ff1b4b1b2e40b77b4bcb2a9f16db97643d694090a39ae2fe6314fed77a9766d82f605d250ca52fa19ac6db')
 provides=("$_pkgname")
 conflicts=("$_pkgname" "${_pkgname}-git")
 

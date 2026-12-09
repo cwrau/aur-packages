@@ -11,7 +11,7 @@ noextract=("${source[0]##*/}")
 depends=("nodejs")
 makedepends=("npm")
 arch=('x86_64')
-sha512sums=('ef2043db6a5babb3e0900c11504e79e5707bd4d15679850a414aee439b8e290a6944d3968b5a1424a5cd7d6ca74de234d8b0e25fccd8e5de20e14f9c5289e5f5')
+sha512sums=('123078186fbe91ceef51d414189ddfd676d6ca69bc71651813b0c7d744c1d5c297cfcedc5451e8f6d81b199bfd5693762c32c40c3552cb43b31c7eeae4763d3e')
 conflicts=("$pkgname" "${pkgname}-git")
 
 package() {

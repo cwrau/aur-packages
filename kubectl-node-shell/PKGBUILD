@@ -3,7 +3,7 @@
 _binname=kubectl-node_shell
 pkgname=${_binname/_/-}
 pkgver=1.12.0 # renovate: datasource=github-releases depName=kvaps/kubectl-node-shell
-pkgrel=4
+pkgrel=1
 pkgdesc="Exec into node via kubectl"
 url="https://github.com/kvaps/$pkgname"
 license=('Apache-2.0')

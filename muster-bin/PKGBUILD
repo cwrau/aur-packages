@@ -16,8 +16,8 @@ source_x86_64=(
 source_aarch64=(
   "$_pkgname-$pkgver-aarch64::$url/releases/download/v$pkgver/${_pkgname}-linux-arm64"
 )
-sha512sums_x86_64=('75f34f7d27cd880affcc2cab97cbfc6915499cc7ff811af3b252bc4612b48f5ec9f123c0c0f80026d2e0aa38a4631df8de86bfb4e3af7d0b7f23b84a4446b02e')
-sha512sums_aarch64=('7043e18672f8576674067d29de734cfa87e51b3cad3e5d3c18209270374fafc93fe9eac2722cfb44f184692a9aab5d9356974438e47813e44330e50dee3d71f6')
+sha512sums_x86_64=('905bd5b6d5db5a172f1c88ed815ecc860892c6bd1e1ca55f6d2b7750fbc0676b853c3a6ba2399031b9247dcf2ab33e2bd7c558bf8a9561bcc44f6b094a62f829')
+sha512sums_aarch64=('0f02254febea21f8ffb125dc216027e9feacbbff1c74d6207693d379844bbfa9f6a3e8a1cf8b10ea4d001d24fc445dfdb848f73b8cc21230971495cac84ebbb6')
 
 package() {
   install -D -m 0755 "$srcdir/$_pkgname-$pkgver-$CARCH" "$pkgdir/usr/bin/$_pkgname"

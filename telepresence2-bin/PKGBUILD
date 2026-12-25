@@ -13,8 +13,8 @@ provides=(telepresence2)
 depends=(sshfs)
 conflicts=("$_pkgname-git" "$_pkgname")
 source_x86_64=("$_name-$pkgver-x86_64::$url/releases/download/v${pkgver}/telepresence-linux-amd64")
-sha512sums_x86_64=('a43d103231c4d8b7551b709607cbc99aeb735993e9c4519cb88426a0bbfefb67be824999f5d9f753e0b8b86951af63973ef5c81077d0506f9a3423812e7432a1')
-sha512sums_aarch64=('7f3af65d7ee41ef44618d1a161f39454756e215b4893fc9ceedc1ec878f7a7d38e55dbbb17cccab651688774d934412524ea751e6afe6cd3eccfe769627b0d6b')
+sha512sums_x86_64=('a23f80ae00c9560e7313ec032c655a31aeed21f1ac2f2dc24737490bf42421accc2da87952a75fd7646ad108d1c0f8de46afee540e3c5c98fdde1b311f2adbc0')
+sha512sums_aarch64=('86abf8e4bf1ec246d6443a091840cb2fd87ab678df13c3bccf298d5074fcbed77b234dc5104512c8095ceab5d4cd7435ecc53a3d66d2a252a0e7fbedb0b4df9c')
 source_aarch64=("$_name-$pkgver-aarch64::$url/releases/download/v${pkgver}/telepresence-linux-arm64")
 
 package() {

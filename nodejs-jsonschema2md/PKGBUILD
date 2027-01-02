@@ -1,7 +1,7 @@
 # Maintainer Chris Werner Rau <aur@cwrau.io>
 
 pkgname=nodejs-jsonschema2md
-pkgver=8.14.0 # renovate: datasource=github-releases depName=adobe/jsonschema2md
+pkgver=9.3.5 # renovate: datasource=github-releases depName=adobe/jsonschema2md
 pkgrel=1
 pkgdesc="Convert Complex JSON Schemas into Markdown Documentation"
 url="https://github.com/adobe/jsonschema2md"
@@ -11,7 +11,7 @@ noextract=("${source[0]##*/}")
 depends=("nodejs")
 makedepends=("npm")
 arch=('x86_64')
-sha512sums=('ef2043db6a5babb3e0900c11504e79e5707bd4d15679850a414aee439b8e290a6944d3968b5a1424a5cd7d6ca74de234d8b0e25fccd8e5de20e14f9c5289e5f5')
+sha512sums=('c6af9193f4a58f886885ba0fa6cef59c1fa1bd1c2b2920be1bcfe6c3db2b4cfcfcbb225330b972d657d9ee4d1183be5af1594219faf9ae0b970a7ec081320260')
 conflicts=("$pkgname" "${pkgname}-git")
 
 package() {
